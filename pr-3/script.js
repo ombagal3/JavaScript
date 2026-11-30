@@ -34,6 +34,7 @@
 
 
 
+
 // 3.Write a function that takes an array and returns the minimum element.
     
 //    let arr=[10,20,2,50,60];
