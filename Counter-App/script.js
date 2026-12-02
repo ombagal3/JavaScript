@@ -8,8 +8,6 @@ const count = document.getElementById("count");
 
 
 
-
-
 btn_1.addEventListener("click", () => {
 count.textContent ++;
 
