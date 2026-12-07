@@ -12,7 +12,6 @@ btn_1.addEventListener("click", () => {
 count.textContent ++;
 
 });
-
 btn_2.addEventListener("click",()=>{
 count.textContent --;
 });
